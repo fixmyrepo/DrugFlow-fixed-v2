@@ -201,7 +201,7 @@
     "src/default/**/*",
     "examples/**/*"
   ],
-  "setup_method": "conda_env_file",
+  "setup_method": "conda_env_yaml",
   "repo_install_cmd": null,
   "checkpoint_download_cmd": "wget -P ./workdir https://zenodo.org/records/14501737/files/drugflow_checkpoints.tar.gz && tar -xzf ./workdir/drugflow_checkpoints.tar.gz -C ./workdir && rm ./workdir/drugflow_checkpoints.tar.gz && wget https://github.com/gnina/gnina/releases/download/v1.1/gnina && chmod +x gnina",
   "special_pip_commands": [
